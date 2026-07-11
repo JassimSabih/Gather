@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Diplomata+SC&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Kufi+Arabic:wght@100..900&family=Noto+Sans+Arabic:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Gather</title>
+</head>
+<body>
+    <!--HEADER-->
+    <header>
+        <div class="logo-nav-container">
+            <!--Logo-->
+            <div class="logo-container">
+                <p class="logo">G</p>
+
+                <h1 class="logo-name">Gather</h1>
+            </div>
+
+            <div class="nav">
+            <a href="">Discover</a>
+            <a href="">Explore</a>
+            <a href="">Groups</a>
+            
+        </div>
+        </div>
+
+        <!--Search Bar-->
+        <div class="search-bar-container">
+            <input class="search-bar" type="text" placeholder="Search posts, groups, or people...">
+            <img src="photos/icons/search.png" alt="search-bar-icon" draggable="false">
+        </div>
+        
+        
+        <!--Create a Post, Notification, account-->
+        <div class="post-noti-account-contaienr">
+            <button class="create-post">+ Post</button>
+
+            <!--Notificantions-->
+            <div class="notification-container">
+                <img src="photos/icons/notifications.png" alt="notification-icon" draggable="false">
+                <div class="notification-numbers">
+                    15
+                </div>
+            </div>
+
+            <!--Account Header-->
+            <div class="account-header">
+                    <div class="account-img"></div>
+                    <p class="account-name display-type">Jassem</p>
+            </div>
+        </div>
+    </header>
+
+    <!--For smaller screens-->
+    <div class="sidebar-overlay">
+
+    <div class="sidebar">
+
+        <div class="sidebar-account-container">
+
+            <div class="sidebar-account-img-name-id">
+            <div class="sidebar-account-img"></div>
+
+            <div class="sidebar-account-name-id">
+                <p class="sidebar-account-name">Jassem</p>
+                <p class="sidebar-account-id">@jassem</p>
+            </div>
+            </div>
+            
+            <div class="sidebar-profile-cotnainer">
+                <img class="profile-icon" src="photos/icons/profile-icon.png" alt="profile-icon">
+                <p class="sidebar-profile-text">Profile</p>
+            </div>
+        </div>
+
+        <div class="sidebar-info">
+            <div class="pss-container">
+                <img src="photos/icons/search.png" alt="search-icon" draggable="false">
+                <p class="pss-name">Search</p>
+            </div>
+
+            <div class="pss-container">
+                <img src="photos/icons/explore-icon.png" alt="explore-icon" draggable="false">
+                <p class="pss-name">Explore</p>
+            </div>
+
+            <div class="pss-container">
+                <img src="photos/icons/group-icon.png" alt="group-icon" draggable="false">
+                <p class="pss-name">Groups</p>
+            </div>
+
+            <div class="pss-container">
+                <img src="photos/icons/post-icon.png" alt="post-icon" draggable="false">
+                <p class="pss-name">Posts</p>
+            </div>
+
+            <div class="pss-container">
+                <img src="photos/icons/members-icon.png" alt="top-memebers-icon" draggable="false">
+                <p class="pss-name">Top Members</p>
+            </div>
+
+            <div class="pss-container">
+                <img src="photos/icons/settings-icon.png" alt="settings-icon" draggable="false">
+                <p class="pss-name">Settings</p>
+            </div>
+
+            <div class="pss-container">
+                <img src="photos/icons/saved-icon.png" alt="profile-icon" draggable="false">
+                <p class="pss-name">Saved Posts</p>
+            </div>
+        </div>
+    </div>
+
+    </div>
+
+    <!--Create post/group-->
+    <button class="create-button">+</button>
+    <div class="create-post-group-container">
+        <div class="new-post-container" onclick="showCreatePost()">
+            <img src="photos/icons/post-icon.png" alt="new-post-icon" draggable="false">
+            <p class="new-post">| New Post</p>
+        </div>
+
+        <div class="new-group-container">
+            <img src="photos/icons/group-icon.png" alt="new-group-icon" draggable="false">
+            <p class="new-group">| New Group</p>
+        </div>
+    </div>
+
+    <div class="overlay"></div>
+
+    <!--TRENDING-->
+    <div class="trending-container">
+
+        <!--Trending Texts-->
+        <div class="trending-texts">
+        <div class="trending-week-impressions">
+            <p class="trending-this-week">🔥TRENDING THIS WEEK</p>
+            <p class="trending-impressions">1.3m Impressions</p>
+        </div>
+
+        <div class="trending-title-see-trending">
+        <h2 class="trending-gather-text">Trending on Gather</h2>
+        <a class="sat">See all Trending →</a>
+        </div>
+        </div>
+
+        <!--Trending Posts-->
+        <div class="trending-posts-container">
+
+        <div class="trending-1">
+            <div class="trending-1-gradient"></div>
+
+            <div class="trending1-info">
+                <div class="trending-account-container">
+                    <img class="trending1-account-img" src="photos/Profile-images/erling-haaland.jpg" alt="">
+
+                    <div class="trending-name-id">
+                        <p class="trending1-account-name">Ahmed Al-Awad</p>
+                        <p class="trending1-account-id">@ahmed01</p>
+                    </div>
+                </div>
+                <div class="trending1-title-description">
+                    <p class="trending1-post-title">why Cristiano Ronaldo is staying with Al-Nasser?</p>
+                    <p class="trending1-description">Ronaldo made his international debut for Portugal in 2003 at the age of 18 and has earned more than 200 caps...</p>
+                </div>
+
+                <div class="trending-likes-commetns-container">
+                    <div class="trending-likes">
+                        <img src="photos/icons/like-icon.png" alt="like-icon">
+                        <p class="trending-likes-numbers">104.3K</p>
+                    </div>
+
+                    <div class="trending-comments">
+                        <img src="photos/icons/comment-icon.png" alt="comment-icon">
+                        <p class="trending-comment-numbers">1300</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="other-trending">
+        <div class="trending">
+            <img class="trending-img" src="photos/Posts-images/anime.avif" alt="post-image">
+
+            <div class="trending-info">
+
+                <div class="trending-account-container">
+                    <img class="trending-account-img" src="photos/Profile-images/Anime-Boy-Black-Profile-Picture.jpg" alt="">
+
+                    <div class="trending-name-id">
+                        <p class="trending1-account-name">Mark Williams</p>
+                        <p class="trending-account-id">@luffymark</p>
+                    </div>
+                </div>
+
+                <p class="trending-post-title">Why Anime Storytelling Hits Different</p>
+                
+                <div class="trending-likes-commetns-container">
+                    <div class="trending-likes">
+                        <img src="photos/icons/like-icon.png" alt="like-icon">
+                        <p class="trending-likes-numbers">23.3K</p>
+                    </div>
+
+                    <div class="trending-comments">
+                        <img src="photos/icons/comment-icon.png" alt="comment-icon">
+                        <p class="trending-comment-numbers">532</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div class="trending">
+            <img class="trending-img" src="photos/Posts-images/RAW-Roman.jpg" alt="post-image">
+
+            <div class="trending-info">
+
+                <div class="trending-account-container">
+                    <img class="trending-account-img" src="photos/Profile-images/pete-dunne.jpg" alt="">
+
+                    <div class="trending-name-id">
+                        <p class="trending1-account-name">Stephen Rock</p>
+                        <p class="trending-account-id">@stephrock</p>
+                    </div>
+                </div>
+
+                <p class="trending-post-title">WWE RAW Results: A new Era begins</p>
+            
+                <div class="trending-likes-commetns-container">
+                    <div class="trending-likes">
+                        <img src="photos/icons/like-icon.png" alt="like-icon">
+                        <p class="trending-likes-numbers">13.3K</p>
+                    </div>
+
+                    <div class="trending-comments">
+                        <img src="photos/icons/comment-icon.png" alt="comment-icon">
+                        <p class="trending-comment-numbers">420</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+            </div>
+        </div>
+        <a class="sat sat-display">See all Trending →</a>
+    </div>
+
+    <!--POPULAR GROUPS-->
+    <div class="popular-groups-container">
+        <div class="pgt-see-all-groups">
+
+            <div class="popular-groups-title-container">
+            <p class="popular-groups-title">Popular Groups</p>
+            <p class="pg-des">Join groups that match your interests</p>
+            </div>
+
+        <a class="sat">See all groups →</a>
+        </div>
+
+        <div class="popular-groups"></div>
+        
+    </div>
+
+    <!--Gather Feed-->
+    <div class="gather-feed-container">
+        <p class="gather-feed-title">Gather's Feed</p>
+
+        <div class="my-groups-feed-posts-top-members">
+
+            <div class="gf-my-groups">
+                <p class="gf-mg-title">My Groups</p>
+                <div class="gf-groups"></div>
+            </div>
+
+            <div class="gf-posts-container"></div>
+
+            <div class="gf-top-members">
+                <p class="gf-tm-title">Top Members</p>
+                <div class="gf-tm-accounts"></div>
+            </div>
+
+        </div>
+    </div>
+
+    
+    <script src="script.js" defer></script>
+</body>
+</html>
